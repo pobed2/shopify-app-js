@@ -98,3 +98,4 @@ shopify app dev
 ```
 
 To update the local package, run `pnpm build` in the package folder, and restart your app.
+
